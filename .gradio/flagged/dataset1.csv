@@ -1,0 +1,27 @@
+Upload an ingredient photo,Prediction,Recommended Filipino Recipes,timestamp
+.gradio\flagged\Upload an ingredient photo\fcbb49d5057e8e6a45ec\Screenshot 2026-12-14 233352.png,Identified: Egg (confidence: 100%),"### Tortang itlog
+**Estimated cost:** ₱15.00 per serving
+**Ingredients:** 2 eggs, 1/4 onion, salt, 1 tsp oil
+
+**Instructions:**
+1. Beat eggs with chopped onion and salt. Fry in a hot pan until golden on both sides.
+
+### Ginisang itlog at carrot
+**Estimated cost:** ₱22.00 per serving
+**Ingredients:** 2 eggs, 1 small carrot, 1 clove garlic, 1 tsp oil
+
+**Instructions:**
+1. Sauté garlic and grated carrot until soft. Add beaten eggs and scramble. Season with salt.",2026-12-14 23:51:51.272661
+.gradio\flagged\Upload an ingredient photo\d81841ccca3ce576e4f5\images.webp,Identified: Potato (confidence: 78%),"### Tortang patatas
+**Estimated cost:** ₱25.00 per serving
+**Ingredients:** 2 potatoes, 1 egg, 1/4 onion, salt, 1 tsp oil
+
+**Instructions:**
+1. Boil and mash potatoes. Mix with egg, onion and salt. Shape and fry until golden.
+
+### Ginisang patatas at carrot
+**Estimated cost:** ₱30.00 per serving
+**Ingredients:** 2 potatoes, 1 carrot, 1 clove garlic, 1/2 onion, 1 tsp oil
+
+**Instructions:**
+1. Sauté garlic and onion. Add diced potato and carrot with a little water. Cover until tender. Season with salt.",2026-12-14 23:52:34.857689

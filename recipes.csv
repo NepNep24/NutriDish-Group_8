@@ -1,0 +1,11 @@
+ingredient,dish,cost_php,ingredients,steps
+tomato,Ginisang kamatis at itlog,25,"2 tomatoes, 1 egg, 1/2 onion, 1 clove garlic, 1 tsp oil","Sauté garlic and onion in oil. Add chopped tomatoes until soft. Pour in beaten egg and stir until cooked. Season with salt."
+tomato,Ensaladang kamatis,15,"2 tomatoes, 1/2 onion, salt, 1 tsp vinegar","Slice tomatoes and onion. Mix with salt and vinegar. Serve fresh."
+egg,Tortang itlog,15,"2 eggs, 1/4 onion, salt, 1 tsp oil","Beat eggs with chopped onion and salt. Fry in a hot pan until golden on both sides."
+egg,Ginisang itlog at carrot,22,"2 eggs, 1 small carrot, 1 clove garlic, 1 tsp oil","Sauté garlic and grated carrot until soft. Add beaten eggs and scramble. Season with salt."
+potato,Tortang patatas,25,"2 potatoes, 1 egg, 1/4 onion, salt, 1 tsp oil","Boil and mash potatoes. Mix with egg, onion and salt. Shape and fry until golden."
+potato,Ginisang patatas at carrot,30,"2 potatoes, 1 carrot, 1 clove garlic, 1/2 onion, 1 tsp oil","Sauté garlic and onion. Add diced potato and carrot with a little water. Cover until tender. Season with salt."
+carrot,Sopas na carrot at patatas,28,"1 carrot, 1 potato, 1/2 onion, 2 cups water, salt","Boil diced carrot, potato and onion in water until soft. Season with salt. Serve hot."
+carrot,Ginisang carrot at repolyo,25,"1 carrot, 1/4 cabbage, 1 clove garlic, 1/2 onion, 1 tsp oil","Sauté garlic and onion. Add sliced carrot, then cabbage. Cook until just tender. Season with salt."
+cabbage,Ginisang repolyo,20,"1/4 cabbage, 1 clove garlic, 1/2 onion, 1 tomato, 1 tsp oil","Sauté garlic, onion and tomato. Add sliced cabbage and cook until just tender. Season with salt."
+cabbage,Nilagang repolyo at patatas,30,"1/4 cabbage, 1 potato, 1/2 onion, 2 cups water, salt","Boil potato and onion until almost soft. Add cabbage and cook 5 more minutes. Season with salt."
