@@ -34,6 +34,8 @@ def normalize_label(label: str) -> str:
     label = label.strip().lower()
     if label.startswith("not an ingre"):
         return "not_an_ingredient"
+    if label in {"cabbage", "cabbages"}:
+        return "cabbage"
     return label
 
 

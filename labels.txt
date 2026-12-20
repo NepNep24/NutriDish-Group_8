@@ -1,6 +1,6 @@
-0 Potato
-1 Tomato
-2 Egg
-3 Carrot
-4 Cabbage
-5 Not an ingre...
+0 Cabbages
+1 carrot
+2 Potato
+3 tomato
+4 egg
+5 not an ingredient

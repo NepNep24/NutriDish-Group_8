@@ -1,3 +1,4 @@
+from model_predictor import normalize_label
 from recipes import get_recipes
 
 
@@ -5,7 +6,7 @@ def test_all_supported_ingredients_have_recipes():
     for label in ("potato", "tomato", "egg", "carrot", "cabbage"):
         recipes = get_recipes(label, 0.95)
         assert recipes is not None
-        assert len(recipes) == 2
+        assert len(recipes) == 5
 
 
 def test_negative_class_is_rejected():
@@ -26,3 +27,7 @@ def test_tomato_lookup_uses_csv_dish_and_cost():
     recipe = get_recipes("tomato", 0.95)[0]
     assert recipe["name"] == "Ginisang kamatis at itlog"
     assert recipe["cost_per_serving_php"] == 25.0
+
+
+def test_uploaded_cabbage_label_is_normalized():
+    assert normalize_label("Cabbages") == "cabbage"
